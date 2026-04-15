@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Natural Gas",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "IiMZn-WEkEyJFxzO_m5qew",
+  "Reference": "WjZHZQoU30iACWvZKq2rOQ/IiMZn-WEkEyJFxzO_m5qew",
+  "ParentRef": "WjZHZQoU30iACWvZKq2rOQ/6VZ8-UDfLUidFK6jLIeUMA",
+  "Created": "2026-04-15T13:18:04.3481058Z",
+  "Updated": "2026-04-15T13:18:04.3481058Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

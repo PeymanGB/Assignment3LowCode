@@ -1,0 +1,51 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "47c143b4-84ab-4270-8fc5-9f26e74ea186",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_RPAD_EventName": {
+            "type": "string"
+          },
+          "in_RPAD_EventDate": {
+            "type": "string"
+          },
+          "in_RPAD_EventRequester": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "filePath": "Something Interesting with autopilot.xaml",
+      "uniqueId": "26c00292-5f73-4ad7-a196-76318cf5c80f",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "UiPathEventConnector": {
+            "type": "string"
+          },
+          "UiPathEvent": {
+            "type": "string"
+          },
+          "UiPathEventObjectType": {
+            "type": "string"
+          },
+          "UiPathEventObjectId": {
+            "type": "string"
+          },
+          "UiPathAdditionalEventData": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}

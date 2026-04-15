@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Event Schedular",
+  "Type": "App",
+  "Id": "HRb7PgS0h0mLQU3yKvETsg",
+  "Reference": "WjZHZQoU30iACWvZKq2rOQ/HRb7PgS0h0mLQU3yKvETsg",
+  "Created": "2026-04-13T12:40:09.4806293Z",
+  "Updated": "2026-04-13T12:40:09.4806293Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

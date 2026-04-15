@@ -1,0 +1,204 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:this="clr-namespace:" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_RPAD_EventName" Type="InArgument(x:String)" />
+    <x:Property Name="in_RPAD_EventDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_RPAD_EventRequester" Type="InArgument(x:String)" />
+  </x:Members>
+  <this:Main.in_RPAD_EventName>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.in_RPAD_EventName>
+  <this:Main.in_RPAD_EventDate>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.in_RPAD_EventDate>
+  <this:Main.in_RPAD_EventRequester>
+    <InArgument x:TypeArguments="x:String" />
+  </this:Main.in_RPAD_EventRequester>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="746,1204" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome Event Schedular" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1181" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="48d48f67-c86f-4033-a9f1-e409f557773d" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,986.5" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,247" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="48d48f67-c86f-4033-a9f1-e409f557773d" Text="[in_RPAD_EventName]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/Pages/ResponsePage.aspx" ContentHash="DwW-jIjgbUC9Mz0Jj2CkKw" DesignTimeRectangle="700, 893, 1524, 68" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="125256ff-e989-48ae-90f0-062885fc5c9b" InformativeScreenshot="98344426430bce43edfb7d97cfb4ed66.jpg" Reference="WjZHZQoU30iACWvZKq2rOQ/zd-0k808QE2UesZwAUTxUA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'INPUT(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,247" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="48d48f67-c86f-4033-a9f1-e409f557773d" Text="[in_RPAD_EventDate]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/Pages/ResponsePage.aspx" ContentHash="UQ0i3ilXEkmEUPSl6Y_8UQ" DesignTimeRectangle="700, 1186, 1524, 68" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-labelledby='QuestionId_r07da914f3ffa4cd2be1a819d54fd80b2 QuestionInfo_r07da914f3ffa4cd2be1a819d54fd80b2' tag='INPUT' /&gt;" Guid="953dceb7-e02a-4c26-8834-7cb9573781fc" InformativeScreenshot="5a59182b2c8ad6aa955017ce876ff3cf.jpg" Reference="WjZHZQoU30iACWvZKq2rOQ/UGci54AvSUG8wDGsTMsdhw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'INPUT(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,247" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="48d48f67-c86f-4033-a9f1-e409f557773d" Text="[in_RPAD_EventRequester]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/Pages/ResponsePage.aspx" ContentHash="JIgb58mURUaaXyFSfBdHjA" DesignTimeRectangle="700, 1480, 1524, 68" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-labelledby='QuestionId_r931637227b354b1db0c6352a7f9ef352 QuestionInfo_r931637227b354b1db0c6352a7f9ef352' tag='INPUT' /&gt;" Guid="c997fcb6-f7ce-4073-8b5f-2a5723f79761" InformativeScreenshot="e5b3c897f52b9d96f30bde8b2fc98fd5.jpg" Reference="WjZHZQoU30iACWvZKq2rOQ/Zez0CulbXEy33TK7FymIzA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185.5" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="48d48f67-c86f-4033-a9f1-e409f557773d" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/Pages/ResponsePage.aspx" ContentHash="XtizGNo2d0GZL_0aOOUeEQ" DesignTimeRectangle="660, 1658, 175, 80" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='form-main-content1' tag='BUTTON' aaname='Submit' /&gt;" Guid="bcd5275f-b6da-4702-a6d6-40b66dfa575b" ImageBase64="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" InformativeScreenshot="a7da63e16df4385bdddf339a6075bc17.jpg" Reference="WjZHZQoU30iACWvZKq2rOQ/fOkloR5xCkCiZolKl4qaVQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" SearchSteps="Selector, Image, SemanticSelector" SemanticSelectorArgument="The button to submit the event scheduler form" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-13, -1813, 2906, 1826" BrowserType="Chrome" ContentHash="1A2SlxJ8gU2gjr0U3eufqA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAADkSURBVDhPY2CAAvNjFwTMj114b37swn8S8HuYfpgB6ArA2PTw2f+Ky9b+l5q9EIxBbJAYSA5uANQQDM0gDNLA39L5nzmnAIxBbJAY2ADm5vb3zM3t//FhllaEZhgGucT44CmwARgasGFGSxsMA2AugCs68ODhf2TgtGgpXI7dyQWnF1AMaDx4GMN2EBYMDsMeiOgGwAxBN0g6OQMjcLEa8ODDB7hByHKMZhYYAQnCGAag20w1A3h9A+BhAMJYDcCH8RlAMCEx1zXhNgAZgPyJC4uUVBI2AD2AiMHoBrxHV0AAvwcAkuYXI9ztKrsAAAAASUVORK5CYII=" InformativeScreenshot="02ba3d9b87719b13af2737c068c7a7b9.jpg" Reference="WjZHZQoU30iACWvZKq2rOQ/xQ0oSmBxRkqLUHznFJFmaA" Selector="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" Url="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=bCDctf0XBkuLyCTwu2UCKasRgwtDfEpNmlLyMM0yKcBUNjFGSDU0UTIzTVYwOTdIVTEyU0wyMllVQi4u" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

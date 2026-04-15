@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="peN7F31eXk2AjYMPRnFouQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="oilprice.com" DesignTimeRectangle="324, 609, 158, 65" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Oil Prices' parentid='primaryNavigation' tag='A' /&gt;" Guid="cb3ed2f5-2f51-4c7d-921c-8031ba8f89ca" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Crude Oil Prices Today | OilPrice.com' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9c644e50214233333b25838180305baa.jpg" xmlns="">0GMmu8MPs4k6XowWaLaSfSg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

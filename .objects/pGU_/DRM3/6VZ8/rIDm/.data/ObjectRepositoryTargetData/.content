@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XPbci23Qb0WdPCZ5uNLDQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="oilprice.com/futures/natural-gas" DesignTimeRectangle="238, 969, 380, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='pagecontent' tag='DIV' type='' class='stat-value open' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="b25429e2-3e3b-4d9d-ac21-54f2d10d2c8e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Natural Gas Futures Contracts | Oilprice.com' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3c5c8f9fcc3bae1f34fb047f060c3de7.jpg" xmlns="">0zFW2RCpChUCJtCL_-3QwMQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

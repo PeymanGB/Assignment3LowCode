@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JIgb58mURUaaXyFSfBdHjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="forms.cloud.microsoft/Pages/ResponsePage.aspx" DesignTimeRectangle="700, 1480, 1524, 68" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-labelledby='QuestionId_r931637227b354b1db0c6352a7f9ef352 QuestionInfo_r931637227b354b1db0c6352a7f9ef352' tag='INPUT' /&gt;" Guid="c997fcb6-f7ce-4073-8b5f-2a5723f79761" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Event Schedular' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e5b3c897f52b9d96f30bde8b2fc98fd5.jpg" xmlns="">0gHbVIbnJA0qiPRqtdrcETQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

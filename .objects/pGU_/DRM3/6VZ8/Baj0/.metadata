@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Oil Prices",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Baj0gYGYpk6O_-9-lkk2Ww",
+  "Reference": "WjZHZQoU30iACWvZKq2rOQ/Baj0gYGYpk6O_-9-lkk2Ww",
+  "ParentRef": "WjZHZQoU30iACWvZKq2rOQ/6VZ8-UDfLUidFK6jLIeUMA",
+  "Created": "2026-04-15T13:17:16.2216851Z",
+  "Updated": "2026-04-15T13:17:16.2216851Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

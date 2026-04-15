@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Event Schedular",
+  "Type": "Screen",
+  "Id": "xQ0oSmBxRkqLUHznFJFmaA",
+  "Reference": "WjZHZQoU30iACWvZKq2rOQ/xQ0oSmBxRkqLUHznFJFmaA",
+  "ParentRef": "WjZHZQoU30iACWvZKq2rOQ/QbIFf6ftwk-jIWlnCu63FQ",
+  "Created": "2026-04-13T12:40:09.7257418Z",
+  "Updated": "2026-04-13T12:40:09.7257418Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
